@@ -48,10 +48,17 @@ face_temporal.spatial_cubble_df <- function(data, col){
   if (rlang::quo_is_missing(col)) col <- sym(get_listcol(data))
 
   # unnest the temporal variables
+  # carry over grouping variables explicitly: `as_tibble()` drops groups
+  # (this used to be masked by tsibble's `as_tibble.grouped_df()`, removed in
+  # tsibble 1.2.0)
+  grp_vars <- dplyr::group_vars(data)
   if (is_tsibble) data$ts <- map(data$ts, tibble::as_tibble)
   out <- as_tibble(data) |>
-    dplyr::select(!!cur_key, !!col) |>
+    dplyr::select(dplyr::all_of(grp_vars), !!cur_key, !!col) |>
     tidyr::unnest(c(!!col))
+  if (length(grp_vars) > 0) {
+    out <- dplyr::group_by(out, dplyr::across(dplyr::all_of(grp_vars)))
+  }
 
   # organise spatial variables into `spatial`
   class(data) <- class(data)[class(data) != "cubble_df"]

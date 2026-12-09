@@ -607,13 +607,10 @@
 
     Code
       (res2 <- face_temporal(res))
-    Message
-      Adding missing grouping variables: `group1`
     Output
       # cubble:   key: id [3], index: date, long form, groups: group1 [2]
       # temporal: 2020-01-01 -- 2020-01-10 [1D], no gaps
-      # spatial:  long [dbl], lat [dbl], elev [dbl], name [chr], wmo_id [dbl], group1
-      #   [dbl]
+      # spatial:  long [dbl], lat [dbl], elev [dbl], name [chr], ... and 2 more
          group1 id          date        prcp  tmax  tmin
           <dbl> <chr>       <date>     <dbl> <dbl> <dbl>
        1      1 ASN00086038 2020-01-01     0  26.8  11  
@@ -635,8 +632,7 @@
     Output
       # cubble:   key: id [3], index: date, long form
       # temporal: 2020-01-01 -- 2020-01-10 [1D], no gaps
-      # spatial:  long [dbl], lat [dbl], elev [dbl], name [chr], wmo_id [dbl], group1
-      #   [dbl]
+      # spatial:  long [dbl], lat [dbl], elev [dbl], name [chr], ... and 2 more
          group1 id          date        prcp  tmax  tmin
           <dbl> <chr>       <date>     <dbl> <dbl> <dbl>
        1      1 ASN00086038 2020-01-01     0  26.8  11  

@@ -222,39 +222,39 @@
     Output
       [[1]]
       # cubble:   key: id [6], index: date, nested form, [sf]
-      # spatial:  [144.49, -37.1, 145.06, -36.95], WGS 84
+      # spatial:  [144.49, -37.1, 145.06, -36.95], WGS 84 (CRS84)
       # temporal: date [date], prcp [dbl], tmax [dbl], tmin [dbl]
-         id     long   lat  elev name  wmo_id ts       type              geometry
-         <chr> <dbl> <dbl> <dbl> <chr>  <dbl> <list>   <chr>          <POINT [°]>
-       1 ASN0~  145. -37.0   290 rede~  94859 <tibble> clim~  (144.5203 -37.0194)
-       2 ASN0~  145. -37.0   290 rede~  94859 <tibble> clim~  (144.5203 -37.0194)
-       3 ASN0~  145. -37.0   290 rede~  94859 <tibble> clim~  (144.5203 -37.0194)
-       4 ASN0~  145. -37.0   290 rede~  94859 <tibble> clim~  (144.5203 -37.0194)
-       5 ASN0~  145. -37.0   290 rede~  94859 <tibble> clim~  (144.5203 -37.0194)
-       6 4062~  145. -37.0    NA CAMP~     NA <tibble> river (144.5403 -37.01512)
-       7 4062~  144. -37.0    NA COLI~     NA <tibble> river (144.4906 -36.96145)
-       8 4062~  145. -36.9    NA WILD~     NA <tibble> river (144.6647 -36.94718)
-       9 4052~  145. -37.1    NA SUGA~     NA <tibble> river  (145.055 -37.05963)
-      10 4052~  145. -37.1    NA SUND~     NA <tibble> river (145.0561 -37.09895)
-      # i 2 more variables: group <int>, dist [m]
+         id           long   lat  elev name         wmo_id ts       type  group   dist
+         <chr>       <dbl> <dbl> <dbl> <chr>         <dbl> <list>   <chr> <int>    [m]
+       1 ASN00088051  145. -37.0   290 redesdale     94859 <tibble> clim~     1    NA 
+       2 ASN00088051  145. -37.0   290 redesdale     94859 <tibble> clim~     1    NA 
+       3 ASN00088051  145. -37.0   290 redesdale     94859 <tibble> clim~     1    NA 
+       4 ASN00088051  145. -37.0   290 redesdale     94859 <tibble> clim~     1    NA 
+       5 ASN00088051  145. -37.0   290 redesdale     94859 <tibble> clim~     1    NA 
+       6 406213       145. -37.0    NA CAMPASPE RI~     NA <tibble> river     1  1838.
+       7 406215       144. -37.0    NA COLIBAN RIV~     NA <tibble> river     1  6963.
+       8 406235       145. -36.9    NA WILD DUCK C~     NA <tibble> river     1 15133.
+       9 405240       145. -37.1    NA SUGARLOAF C~     NA <tibble> river     1 47673.
+      10 405212       145. -37.1    NA SUNDAY CREE~     NA <tibble> river     1 48364.
+      # i 1 more variable: geometry <POINT [°]>
       
       [[2]]
       # cubble:   key: id [6], index: date, nested form, [sf]
-      # spatial:  [147.57, -37.81, 149.16, -37.54], WGS 84
+      # spatial:  [147.57, -37.81, 149.16, -37.54], WGS 84 (CRS84)
       # temporal: date [date], prcp [dbl], tmax [dbl], tmin [dbl]
-         id     long   lat  elev name  wmo_id ts       type              geometry
-         <chr> <dbl> <dbl> <dbl> <chr>  <dbl> <list>   <chr>          <POINT [°]>
-       1 ASN0~  148. -37.7  62.7 orbo~  95918 <tibble> clim~  (148.4667 -37.6922)
-       2 ASN0~  148. -37.7  62.7 orbo~  95918 <tibble> clim~  (148.4667 -37.6922)
-       3 ASN0~  148. -37.7  62.7 orbo~  95918 <tibble> clim~  (148.4667 -37.6922)
-       4 ASN0~  148. -37.7  62.7 orbo~  95918 <tibble> clim~  (148.4667 -37.6922)
-       5 ASN0~  148. -37.7  62.7 orbo~  95918 <tibble> clim~  (148.4667 -37.6922)
-       6 2222~  148. -37.7  NA   SNOW~     NA <tibble> river  (148.451 -37.70739)
-       7 2222~  149. -37.8  NA   SNOW~     NA <tibble> river (148.5278 -37.79889)
-       8 2232~  148. -37.8  NA   TAMB~     NA <tibble> river (147.8491 -37.75731)
-       9 2212~  149. -37.5  NA   CANN~     NA <tibble> river (149.1567 -37.53865)
-      10 2242~  148. -37.8  NA   MITC~     NA <tibble> river   (147.5722 -37.815)
-      # i 2 more variables: group <int>, dist [m]
+         id           long   lat  elev name         wmo_id ts       type  group   dist
+         <chr>       <dbl> <dbl> <dbl> <chr>         <dbl> <list>   <chr> <int>    [m]
+       1 ASN00084145  148. -37.7  62.7 orbost        95918 <tibble> clim~     2    NA 
+       2 ASN00084145  148. -37.7  62.7 orbost        95918 <tibble> clim~     2    NA 
+       3 ASN00084145  148. -37.7  62.7 orbost        95918 <tibble> clim~     2    NA 
+       4 ASN00084145  148. -37.7  62.7 orbost        95918 <tibble> clim~     2    NA 
+       5 ASN00084145  148. -37.7  62.7 orbost        95918 <tibble> clim~     2    NA 
+       6 222201       148. -37.7  NA   SNOWY RIVER~     NA <tibble> river     2  2185.
+       7 222203       149. -37.8  NA   SNOWY RIVER~     NA <tibble> river     2 13022.
+       8 223209       148. -37.8  NA   TAMBO RIVER~     NA <tibble> river     2 54797.
+       9 221224       149. -37.5  NA   CANN RIVER ~     NA <tibble> river     2 63127.
+      10 224217       148. -37.8  NA   MITCHELL RI~     NA <tibble> river     2 79816.
+      # i 1 more variable: geometry <POINT [°]>
       
 
 ---
@@ -880,49 +880,49 @@
       [[1]]
       [[1]][[1]]
       # cubble:   key: id [2], index: date, nested form, [sf]
-      # spatial:  [144.52, -37.02, 144.54, -37.02], WGS 84
+      # spatial:  [144.52, -37.02, 144.54, -37.02], WGS 84 (CRS84)
       # temporal: date [date], matched [dbl]
-        id         long   lat  elev name  wmo_id type              geometry group
-        <chr>     <dbl> <dbl> <dbl> <chr>  <dbl> <chr>          <POINT [°]> <int>
-      1 ASN00088~  145. -37.0   290 rede~  94859 clim~  (144.5203 -37.0194)     1
-      2 406213     145. -37.0    NA CAMP~     NA river (144.5403 -37.01512)     1
-      # i 3 more variables: dist [m], ts <list>, match_res <dbl>
+        id           long   lat  elev name           wmo_id type  group  dist ts      
+        <chr>       <dbl> <dbl> <dbl> <chr>           <dbl> <chr> <int>   [m] <list>  
+      1 ASN00088051  145. -37.0   290 redesdale       94859 clim~     1   NA  <tibble>
+      2 406213       145. -37.0    NA CAMPASPE RIVE~     NA river     1 1838. <tibble>
+      # i 2 more variables: geometry <POINT [°]>, match_res <dbl>
       
       
       [[2]]
       [[2]][[1]]
       # cubble:   key: id [2], index: date, nested form, [sf]
-      # spatial:  [148.45, -37.71, 148.47, -37.69], WGS 84
+      # spatial:  [148.45, -37.71, 148.47, -37.69], WGS 84 (CRS84)
       # temporal: date [date], matched [dbl]
-        id         long   lat  elev name  wmo_id type             geometry group
-        <chr>     <dbl> <dbl> <dbl> <chr>  <dbl> <chr>         <POINT [°]> <int>
-      1 ASN00084~  148. -37.7  62.7 orbo~  95918 clim~ (148.4667 -37.6922)     2
-      2 222201     148. -37.7  NA   SNOW~     NA river (148.451 -37.70739)     2
-      # i 3 more variables: dist [m], ts <list>, match_res <dbl>
+        id           long   lat  elev name           wmo_id type  group  dist ts      
+        <chr>       <dbl> <dbl> <dbl> <chr>           <dbl> <chr> <int>   [m] <list>  
+      1 ASN00084145  148. -37.7  62.7 orbost          95918 clim~     2   NA  <tibble>
+      2 222201       148. -37.7  NA   SNOWY RIVER @~     NA river     2 2185. <tibble>
+      # i 2 more variables: geometry <POINT [°]>, match_res <dbl>
       
       
       [[3]]
       [[3]][[1]]
       # cubble:   key: id [2], index: date, nested form, [sf]
-      # spatial:  [147.13, -38.14, 147.13, -38.12], WGS 84
+      # spatial:  [147.13, -38.14, 147.13, -38.12], WGS 84 (CRS84)
       # temporal: date [date], matched [dbl]
-        id         long   lat  elev name  wmo_id type              geometry group
-        <chr>     <dbl> <dbl> <dbl> <chr>  <dbl> <chr>          <POINT [°]> <int>
-      1 ASN00085~  147. -38.1   4.6 east~  94907 clim~  (147.1322 -38.1156)     3
-      2 226027     147. -38.1  NA   LA T~     NA river (147.1278 -38.14491)     3
-      # i 3 more variables: dist [m], ts <list>, match_res <dbl>
+        id           long   lat  elev name           wmo_id type  group  dist ts      
+        <chr>       <dbl> <dbl> <dbl> <chr>           <dbl> <chr> <int>   [m] <list>  
+      1 ASN00085072  147. -38.1   4.6 east sale air~  94907 clim~     3   NA  <tibble>
+      2 226027       147. -38.1  NA   LA TROBE RIVE~     NA river     3 3282. <tibble>
+      # i 2 more variables: geometry <POINT [°]>, match_res <dbl>
       
       
       [[4]]
       [[4]][[1]]
       # cubble:   key: id [2], index: date, nested form, [sf]
-      # spatial:  [144.76, -36.16, 144.77, -36.13], WGS 84
+      # spatial:  [144.76, -36.16, 144.77, -36.13], WGS 84 (CRS84)
       # temporal: date [date], matched [dbl]
-        id         long   lat  elev name  wmo_id type              geometry group
-        <chr>     <dbl> <dbl> <dbl> <chr>  <dbl> <chr>          <POINT [°]> <int>
-      1 ASN00080~  145. -36.2    96 echu~  94861 clim~  (144.7642 -36.1647)     4
-      2 406704     145. -36.1    NA DEAK~     NA river (144.7693 -36.12866)     4
-      # i 3 more variables: dist [m], ts <list>, match_res <dbl>
+        id           long   lat  elev name           wmo_id type  group  dist ts      
+        <chr>       <dbl> <dbl> <dbl> <chr>           <dbl> <chr> <int>   [m] <list>  
+      1 ASN00080015  145. -36.2    96 echuca  aerod~  94861 clim~     4   NA  <tibble>
+      2 406704       145. -36.1    NA DEAKIN MAIN D~     NA river     4 4034. <tibble>
+      # i 2 more variables: geometry <POINT [°]>, match_res <dbl>
       
       
 

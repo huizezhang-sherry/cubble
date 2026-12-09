@@ -61,8 +61,7 @@ tbl_sum.spatial_cubble_df <- function(x){
     line3 <- NULL
   } else{
     all <- map(x$ts[[1]], tibble::type_sum)
-    line3 <- glue::glue_collapse(
-      glue::glue("{names(all)} [{all}]"), sep = ", ")
+    line3 <- fit_header_vars(all, "temporal")
   }
 
 
@@ -110,8 +109,7 @@ tbl_sum.temporal_cubble_df <- function(x){
   # line 3: spatial variables
   all <- map(spatial(x), tibble::type_sum)
   spatial_vars <- all[names(all) != key]
-  line3 <- glue::glue_collapse(
-    glue::glue("{names(spatial_vars)} [{spatial_vars}]"), sep = ", ")
+  line3 <- fit_header_vars(spatial_vars, "spatial")
 
   c("cubble" = line1, "temporal" = line2, "spatial" = line3)
 
@@ -151,3 +149,23 @@ is_tsibble <- function(data) inherits(data, "tbl_ts")
 
 
 
+
+# Collapse "name [type]" pairs into one header line that fits the console
+# width, so pillar does not wrap it onto a second line. Variables that do not
+# fit are summarised as "... and N more".
+fit_header_vars <- function(vars, label, width = getOption("width")) {
+  items <- as.character(glue::glue("{names(vars)} [{vars}]"))
+  n <- length(items)
+  if (n == 0) return(NULL)
+  # pillar prints the header as "# <label>: <value>", padding labels to align
+  avail <- width - nchar("# ") - nchar("temporal: ") - 1
+  full <- paste0(items, collapse = ", ")
+  if (cli::ansi_nchar(full, type = "width") <= avail) return(full)
+
+  for (k in rev(seq_len(n - 1))) {
+    more <- paste0(cli::symbol$ellipsis, " and ", n - k, " more")
+    out <- paste0(c(items[seq_len(k)], more), collapse = ", ")
+    if (cli::ansi_nchar(out, type = "width") <= avail) return(out)
+  }
+  paste0(cli::symbol$ellipsis, " ", n, " variables")
+}

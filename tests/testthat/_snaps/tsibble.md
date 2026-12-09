@@ -162,8 +162,7 @@
     Output
       # cubble:   key: id [3], index: week, long form, [tsibble]
       # temporal: 1 -- 2 [1], no gaps
-      # spatial:  elev [dbl], name [chr], wmo_id [dbl], long [dbl], lat [dbl],
-      #   geometry [POINT [°]]
+      # spatial:  elev [dbl], name [chr], wmo_id [dbl], long [dbl], ... and 2 more
          week id           tmax
         <dbl> <chr>       <dbl>
       1     1 ASN00086038  24.5

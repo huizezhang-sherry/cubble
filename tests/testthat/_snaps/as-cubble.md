@@ -86,7 +86,7 @@
       as_cubble(dt, key = id, index = date)
     Output
       # cubble:   key: id [3], index: date, nested form, [sf]
-      # spatial:  [144.83, -37.98, 145.1, -37.67], WGS 84
+      # spatial:  [144.83, -37.98, 145.1, -37.67], WGS 84 (CRS84)
       # temporal: date [date], prcp [dbl], tmax [dbl], tmin [dbl]
         id           elev name   wmo_id  long   lat            geometry ts      
       * <chr>       <dbl> <chr>   <dbl> <dbl> <dbl>         <POINT [°]> <list>  
@@ -238,7 +238,7 @@
       as_cubble(dt, key = id, index = date)
     Output
       # cubble:   key: id [3], index: date, nested form, [sf]
-      # spatial:  [144.83, -37.98, 145.1, -37.67], WGS 84
+      # spatial:  [144.83, -37.98, 145.1, -37.67], WGS 84 (CRS84)
       # temporal: prcp [dbl], tmax [dbl], tmin [dbl], date [date]
         id           elev name   wmo_id            geometry  long   lat ts      
         <chr>       <dbl> <chr>   <dbl>         <POINT [°]> <dbl> <dbl> <list>  
